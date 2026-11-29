@@ -1,0 +1,34 @@
+[
+  {
+    "Id": 2,
+    "Title": "Clean Code",
+    "Author": "Robert Martin",
+    "Category": "Technology",
+    "Price": 65.5,
+    "Quantity": 3
+  },
+  {
+    "Id": 3,
+    "Title": "A Brief History of Time",
+    "Author": "Stephen Hawking",
+    "Category": "Science",
+    "Price": 40,
+    "Quantity": 4
+  },
+  {
+    "Id": 4,
+    "Title": "The Little Prince",
+    "Author": "Antoine de Saint-Exupery",
+    "Category": "Children",
+    "Price": 18.9,
+    "Quantity": 0
+  },
+  {
+    "Id": 5,
+    "Title": "igi",
+    "Author": "jemal",
+    "Category": "Fiction",
+    "Price": 20,
+    "Quantity": 3
+  }
+]

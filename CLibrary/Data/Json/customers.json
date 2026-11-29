@@ -1,0 +1,16 @@
+[
+  {
+    "type": "student",
+    "School": "Tbilisi State University",
+    "Id": 2,
+    "Phone": "599 44 55 66",
+    "Name": "Ana Kapanadze"
+  },
+  {
+    "type": "teacher",
+    "Subject": "Mathematics",
+    "Id": 3,
+    "Phone": "577 77 88 99",
+    "Name": "Giorgi Lomidze"
+  }
+]

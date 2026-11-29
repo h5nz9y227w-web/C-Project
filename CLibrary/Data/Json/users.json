@@ -1,0 +1,12 @@
+[
+  {
+    "Email": "khulelidzeliza@gmail.com",
+    "PasswordHash": "600000.uZJFG7H9kvdi4l8i/bB1WA==.CNj03lwm+qRbOwLyM+3yE7MrlGbEy9j/wR1Q1ZHeayU=",
+    "Role": "Customer",
+    "CustomerId": null,
+    "CreatedAt": "2026-11-19T14:57:19.776653Z",
+    "SessionHash": "3417264F8BCD8B17D267D86A40651B8918DFA4404D33CF76551B9A5CF518015F",
+    "SessionExpires": "2026-12-19T14:57:19.779692Z",
+    "Id": 1
+  }
+]
